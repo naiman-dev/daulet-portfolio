@@ -1,0 +1,113 @@
+@import "./base.css";
+body {
+  --bg: #f1f0ea;
+  --a: #6541d7;
+  --ink: #171620;
+}
+body.night {
+  --a: #ac99ff;
+  --bg: #131219;
+}
+header {
+  border-bottom: 1px solid #8886;
+}
+.hero {
+  padding: 4vw var(--pad);
+}
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Unbounded Variable", sans-serif;
+  letter-spacing: -0.066em;
+  font-weight: 600;
+}
+h1 {
+  margin: 28px 0;
+  font-size: 8vw;
+}
+.hero h1 {
+  font-size: 11.8vw;
+  line-height: 0.98;
+}
+.hero span,
+small {
+  color: var(--a);
+}
+.cta {
+  background: #6043ce;
+  border-radius: 40px;
+}
+.strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2vw;
+  padding: 0 var(--pad);
+}
+.strip a {
+  transition: 0.4s;
+}
+.strip a:hover {
+  transform: translateY(-12px) rotate(-2deg);
+}
+.project {
+  display: grid;
+  grid-template-columns: 50% 1fr;
+  align-items: center;
+  gap: 5vw;
+  padding: 32px 0;
+  border-top: 1px solid #8886;
+}
+.project:hover img {
+  transform: scale(0.97);
+}
+img {
+  transition: 0.4s;
+}
+h2,
+h3 {
+  margin-top: 26px;
+}
+h3 {
+  font-size: clamp(22px, 3vw, 52px);
+}
+p,
+.line {
+  font-size: clamp(17px, 1.6vw, 32px);
+}
+.screen,
+.phone {
+  margin: 28px auto;
+}
+.phone {
+  max-width: 360px;
+}
+button[aria-pressed="true"] {
+  border-bottom: 2px solid var(--a);
+}
+@media (max-width: 740px) {
+  .hero {
+    padding-block: 52px;
+  }
+  .hero .row {
+    font-size: 13px;
+    display: grid;
+    justify-items: start;
+    gap: 25px;
+  }
+  .hero h1 {
+    margin: 40px 0;
+  }
+  .project {
+    display: block;
+  }
+  .project img {
+    margin-bottom: 18px;
+  }
+  .strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .strip a:first-child {
+    grid-column: span 2;
+  }
+}
